@@ -190,7 +190,7 @@ text
 
 📧 **Email:** [naiduyashvanth4@gmail.com](mailto:naiduyashvanth4@gmail.com)  
 📱 **Phone:** +91 6305322718  
-📍 **Location:** Tadipatri, Andhra Pradesh, India
+📍 **Location:** Andhra Pradesh - India
 
 </div>
 
